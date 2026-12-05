@@ -1,0 +1,159 @@
+{
+  "task": "credit_default",
+  "preprocessor_path": "C:\\Users\\HP\\OneDrive\\Documents\\CreditCardFraudDetection\\models\\credit_default\\preprocessor.joblib",
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "slug": "logistic_regression",
+      "artifact_path": "C:\\Users\\HP\\OneDrive\\Documents\\CreditCardFraudDetection\\models\\credit_default\\logistic_regression.joblib",
+      "threshold": 0.6015269762948312,
+      "cv_roc_auc": 0.7633,
+      "hyperparameters": {
+        "class_weight": "balanced",
+        "C": 10.0
+      },
+      "test_metrics": {
+        "Model": "Logistic Regression",
+        "Variant": "cv_tuned_oof_threshold",
+        "Threshold": 0.6015,
+        "Accuracy (%)": 77.6,
+        "Precision (%)": 49.42,
+        "Recall (%)": 54.71,
+        "F1 (%)": 51.93,
+        "ROC-AUC": 0.7514,
+        "PR-AUC": 0.5024,
+        "TN": 3930,
+        "FP": 743,
+        "FN": 601,
+        "TP": 726,
+        "FPR (%)": 15.8999,
+        "CV Score": 0.7633,
+        "Fit Time (s)": 12.57
+      }
+    },
+    {
+      "model_name": "Decision Tree",
+      "slug": "decision_tree",
+      "artifact_path": "C:\\Users\\HP\\OneDrive\\Documents\\CreditCardFraudDetection\\models\\credit_default\\decision_tree.joblib",
+      "threshold": 0.30833333333333335,
+      "cv_roc_auc": 0.7703,
+      "hyperparameters": {
+        "min_samples_leaf": 100,
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "test_metrics": {
+        "Model": "Decision Tree",
+        "Variant": "cv_tuned_oof_threshold",
+        "Threshold": 0.3083,
+        "Accuracy (%)": 78.88,
+        "Precision (%)": 52.21,
+        "Recall (%)": 53.35,
+        "F1 (%)": 52.78,
+        "ROC-AUC": 0.7679,
+        "PR-AUC": 0.5429,
+        "TN": 4025,
+        "FP": 648,
+        "FN": 619,
+        "TP": 708,
+        "FPR (%)": 13.8669,
+        "CV Score": 0.7703,
+        "Fit Time (s)": 24.89
+      }
+    },
+    {
+      "model_name": "Random Forest",
+      "slug": "random_forest",
+      "artifact_path": "C:\\Users\\HP\\OneDrive\\Documents\\CreditCardFraudDetection\\models\\credit_default\\random_forest.joblib",
+      "threshold": 0.31775966639667824,
+      "cv_roc_auc": 0.7861,
+      "hyperparameters": {
+        "n_estimators": 250,
+        "min_samples_leaf": 25,
+        "max_depth": 16,
+        "class_weight": null
+      },
+      "test_metrics": {
+        "Model": "Random Forest",
+        "Variant": "cv_tuned_oof_threshold",
+        "Threshold": 0.3178,
+        "Accuracy (%)": 79.45,
+        "Precision (%)": 53.47,
+        "Recall (%)": 54.56,
+        "F1 (%)": 54.01,
+        "ROC-AUC": 0.7787,
+        "PR-AUC": 0.5578,
+        "TN": 4043,
+        "FP": 630,
+        "FN": 603,
+        "TP": 724,
+        "FPR (%)": 13.4817,
+        "CV Score": 0.7861,
+        "Fit Time (s)": 196.21
+      }
+    },
+    {
+      "model_name": "XGBoost",
+      "slug": "xgboost",
+      "artifact_path": "C:\\Users\\HP\\OneDrive\\Documents\\CreditCardFraudDetection\\models\\credit_default\\xgboost.joblib",
+      "threshold": 0.2982501685619354,
+      "cv_roc_auc": 0.788,
+      "hyperparameters": {
+        "subsample": 0.8,
+        "n_estimators": 250,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.8
+      },
+      "test_metrics": {
+        "Model": "XGBoost",
+        "Variant": "cv_tuned_oof_threshold",
+        "Threshold": 0.2983,
+        "Accuracy (%)": 79.3,
+        "Precision (%)": 53.11,
+        "Recall (%)": 54.71,
+        "F1 (%)": 53.9,
+        "ROC-AUC": 0.7821,
+        "PR-AUC": 0.5644,
+        "TN": 4032,
+        "FP": 641,
+        "FN": 601,
+        "TP": 726,
+        "FPR (%)": 13.7171,
+        "CV Score": 0.788,
+        "Fit Time (s)": 133.48
+      }
+    },
+    {
+      "model_name": "LightGBM",
+      "slug": "lightgbm",
+      "artifact_path": "C:\\Users\\HP\\OneDrive\\Documents\\CreditCardFraudDetection\\models\\credit_default\\lightgbm.joblib",
+      "threshold": 0.284649173905269,
+      "cv_roc_auc": 0.7836,
+      "hyperparameters": {
+        "num_leaves": 31,
+        "n_estimators": 150,
+        "max_depth": -1,
+        "learning_rate": 0.05
+      },
+      "test_metrics": {
+        "Model": "LightGBM",
+        "Variant": "cv_tuned_oof_threshold",
+        "Threshold": 0.2846,
+        "Accuracy (%)": 78.83,
+        "Precision (%)": 51.96,
+        "Recall (%)": 56.97,
+        "F1 (%)": 54.35,
+        "ROC-AUC": 0.7826,
+        "PR-AUC": 0.5628,
+        "TN": 3974,
+        "FP": 699,
+        "FN": 571,
+        "TP": 756,
+        "FPR (%)": 14.9583,
+        "CV Score": 0.7836,
+        "Fit Time (s)": 72.8
+      }
+    }
+  ]
+}

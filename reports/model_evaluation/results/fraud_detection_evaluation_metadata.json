@@ -1,0 +1,127 @@
+{
+  "task": "fraud_detection",
+  "selected_model": "LightGBM",
+  "selected_variant": "class_weighted",
+  "selection_reason": "Selected 'LightGBM' (class_weighted) because it achieved the highest PR-AUC (0.8785) with ROC-AUC=0.9767, Recall=82.65% (81 of 98 frauds caught), Precision=89.01%, F1=85.71%, and FPR=0.0176% (10 false positives out of 56,864 genuine transactions) at threshold=0.291.",
+  "selected_threshold": 0.2911208609875356,
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "task_name": "fraud_detection",
+      "threshold": 0.95,
+      "accuracy_pct": 99.91748885221726,
+      "precision_pct": 72.17391304347827,
+      "recall_pct": 84.6938775510204,
+      "f1_pct": 77.93427230046949,
+      "roc_auc": 0.9679432057009636,
+      "pr_auc": 0.74737850417176,
+      "tn": 56832,
+      "fp": 32,
+      "fn": 15,
+      "tp": 83,
+      "fpr_pct": 0.056274620146314014,
+      "experiment_variant": "smote_0.1",
+      "cv_score": 0.754508999271066,
+      "best_params": {
+        "C": 10.0
+      },
+      "fit_time_seconds": 24.979064699960873
+    },
+    {
+      "model_name": "Decision Tree",
+      "task_name": "fraud_detection",
+      "threshold": 0.95,
+      "accuracy_pct": 99.94908886626172,
+      "precision_pct": 89.65517241379311,
+      "recall_pct": 79.59183673469387,
+      "f1_pct": 84.32432432432432,
+      "roc_auc": 0.9425183287299163,
+      "pr_auc": 0.725381428679472,
+      "tn": 56855,
+      "fp": 9,
+      "fn": 20,
+      "tp": 78,
+      "fpr_pct": 0.015827236916150816,
+      "experiment_variant": "smote_0.1",
+      "cv_score": 0.7214677845271513,
+      "best_params": {
+        "min_samples_leaf": 30,
+        "max_depth": 8
+      },
+      "fit_time_seconds": 136.66758799995296
+    },
+    {
+      "model_name": "Random Forest",
+      "task_name": "fraud_detection",
+      "threshold": 0.802496055706353,
+      "accuracy_pct": 99.9438221972543,
+      "precision_pct": 85.1063829787234,
+      "recall_pct": 81.63265306122449,
+      "f1_pct": 83.33333333333334,
+      "roc_auc": 0.9767906670265181,
+      "pr_auc": 0.867444525248975,
+      "tn": 56850,
+      "fp": 14,
+      "fn": 18,
+      "tp": 80,
+      "fpr_pct": 0.024620146314012378,
+      "experiment_variant": "smote_0.1",
+      "cv_score": 0.8320851430664522,
+      "best_params": {
+        "min_samples_leaf": 10,
+        "max_depth": 10
+      },
+      "fit_time_seconds": 185.2853000999894
+    },
+    {
+      "model_name": "XGBoost",
+      "task_name": "fraud_detection",
+      "threshold": 0.95,
+      "accuracy_pct": 99.95259997893332,
+      "precision_pct": 90.80459770114942,
+      "recall_pct": 80.61224489795919,
+      "f1_pct": 85.4054054054054,
+      "roc_auc": 0.9810629443110953,
+      "pr_auc": 0.8677237110422593,
+      "tn": 56856,
+      "fp": 8,
+      "fn": 19,
+      "tp": 79,
+      "fpr_pct": 0.014068655036578503,
+      "experiment_variant": "class_weighted",
+      "cv_score": 0.8440348110149124,
+      "best_params": {
+        "subsample": 0.8,
+        "n_estimators": 250,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      "fit_time_seconds": 91.47410789993592
+    },
+    {
+      "model_name": "LightGBM",
+      "task_name": "fraud_detection",
+      "threshold": 0.2911208609875356,
+      "accuracy_pct": 99.95259997893332,
+      "precision_pct": 89.01098901098901,
+      "recall_pct": 82.6530612244898,
+      "f1_pct": 85.71428571428571,
+      "roc_auc": 0.9766978928600141,
+      "pr_auc": 0.8784749679209622,
+      "tn": 56854,
+      "fp": 10,
+      "fn": 17,
+      "tp": 81,
+      "fpr_pct": 0.01758581879572313,
+      "experiment_variant": "class_weighted",
+      "cv_score": 0.8465021356492747,
+      "best_params": {
+        "num_leaves": 63,
+        "n_estimators": 150,
+        "learning_rate": 0.1
+      },
+      "fit_time_seconds": 49.27057000005152
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "task": "credit_default",
+  "selected_model": "LightGBM",
+  "selected_variant": "cv_tuned_oof_threshold",
+  "selection_reason": "Selected 'LightGBM' because it achieved the highest ROC-AUC (0.7826) and strong PR-AUC (0.5628) with F1=54.35% (Recall=56.97%, Precision=51.96%, Accuracy=78.83%) at threshold=0.285 on the untouched test set.",
+  "selected_threshold": 0.284649173905269,
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "task_name": "credit_default",
+      "threshold": 0.6015269762948312,
+      "accuracy_pct": 77.60000000000001,
+      "precision_pct": 49.4213750850919,
+      "recall_pct": 54.70987189148455,
+      "f1_pct": 51.931330472103,
+      "roc_auc": 0.7513971376879897,
+      "pr_auc": 0.5023873180009333,
+      "tn": 3930,
+      "fp": 743,
+      "fn": 601,
+      "tp": 726,
+      "fpr_pct": 15.899850203295527,
+      "experiment_variant": "cv_tuned_oof_threshold",
+      "cv_score": 0.7632675263896844,
+      "best_params": {
+        "class_weight": "balanced",
+        "C": 10.0
+      },
+      "fit_time_seconds": 12.565631200093776
+    },
+    {
+      "model_name": "Decision Tree",
+      "task_name": "credit_default",
+      "threshold": 0.30833333333333335,
+      "accuracy_pct": 78.88333333333334,
+      "precision_pct": 52.21238938053098,
+      "recall_pct": 53.353428786737,
+      "f1_pct": 52.776742452478565,
+      "roc_auc": 0.7679084790353151,
+      "pr_auc": 0.5428677976097452,
+      "tn": 4025,
+      "fp": 648,
+      "fn": 619,
+      "tp": 708,
+      "fpr_pct": 13.866894928311577,
+      "experiment_variant": "cv_tuned_oof_threshold",
+      "cv_score": 0.7703290574037855,
+      "best_params": {
+        "min_samples_leaf": 100,
+        "max_depth": 8,
+        "class_weight": null
+      },
+      "fit_time_seconds": 24.886281199986115
+    },
+    {
+      "model_name": "Random Forest",
+      "task_name": "credit_default",
+      "threshold": 0.31775966639667824,
+      "accuracy_pct": 79.45,
+      "precision_pct": 53.4711964549483,
+      "recall_pct": 54.559155990957045,
+      "f1_pct": 54.00969787392764,
+      "roc_auc": 0.7786921001227045,
+      "pr_auc": 0.5578087258451285,
+      "tn": 4043,
+      "fp": 630,
+      "fn": 603,
+      "tp": 724,
+      "fpr_pct": 13.481703402525143,
+      "experiment_variant": "cv_tuned_oof_threshold",
+      "cv_score": 0.7861309932807895,
+      "best_params": {
+        "n_estimators": 250,
+        "min_samples_leaf": 25,
+        "max_depth": 16,
+        "class_weight": null
+      },
+      "fit_time_seconds": 196.2073514999356
+    },
+    {
+      "model_name": "XGBoost",
+      "task_name": "credit_default",
+      "threshold": 0.2982501685619354,
+      "accuracy_pct": 79.3,
+      "precision_pct": 53.10899780541332,
+      "recall_pct": 54.70987189148455,
+      "f1_pct": 53.89755011135857,
+      "roc_auc": 0.7820869975525195,
+      "pr_auc": 0.5644460878171756,
+      "tn": 4032,
+      "fp": 641,
+      "fn": 601,
+      "tp": 726,
+      "fpr_pct": 13.717098223839075,
+      "experiment_variant": "cv_tuned_oof_threshold",
+      "cv_score": 0.7880198399715679,
+      "best_params": {
+        "subsample": 0.8,
+        "n_estimators": 250,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.8
+      },
+      "fit_time_seconds": 133.47522450005636
+    },
+    {
+      "model_name": "LightGBM",
+      "task_name": "credit_default",
+      "threshold": 0.284649173905269,
+      "accuracy_pct": 78.83333333333333,
+      "precision_pct": 51.958762886597945,
+      "recall_pct": 56.97061039939714,
+      "f1_pct": 54.349388928828176,
+      "roc_auc": 0.7825665921257796,
+      "pr_auc": 0.562767870666933,
+      "tn": 3974,
+      "fp": 699,
+      "fn": 571,
+      "tp": 756,
+      "fpr_pct": 14.958270918039803,
+      "experiment_variant": "cv_tuned_oof_threshold",
+      "cv_score": 0.7835817302046522,
+      "best_params": {
+        "num_leaves": 31,
+        "n_estimators": 150,
+        "max_depth": -1,
+        "learning_rate": 0.05
+      },
+      "fit_time_seconds": 72.79842160001863
+    }
+  ]
+}

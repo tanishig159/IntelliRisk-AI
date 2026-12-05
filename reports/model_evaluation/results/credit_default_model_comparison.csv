@@ -1,0 +1,6 @@
+Model,Variant,Threshold,Accuracy (%),Precision (%),Recall (%),F1 (%),ROC-AUC,PR-AUC,TN,FP,FN,TP,FPR (%),CV Score,Fit Time (s)
+LightGBM,cv_tuned_oof_threshold,0.2846,78.83,51.96,56.97,54.35,0.7826,0.5628,3974,699,571,756,14.9583,0.7836,72.8
+XGBoost,cv_tuned_oof_threshold,0.2983,79.3,53.11,54.71,53.9,0.7821,0.5644,4032,641,601,726,13.7171,0.788,133.48
+Random Forest,cv_tuned_oof_threshold,0.3178,79.45,53.47,54.56,54.01,0.7787,0.5578,4043,630,603,724,13.4817,0.7861,196.21
+Decision Tree,cv_tuned_oof_threshold,0.3083,78.88,52.21,53.35,52.78,0.7679,0.5429,4025,648,619,708,13.8669,0.7703,24.89
+Logistic Regression,cv_tuned_oof_threshold,0.6015,77.6,49.42,54.71,51.93,0.7514,0.5024,3930,743,601,726,15.8999,0.7633,12.57

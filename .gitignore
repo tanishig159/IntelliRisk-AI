@@ -1,0 +1,40 @@
+# Raw datasets and archives (keep large raw data out of Git)
+archive/
+default+of+credit+card+clients/
+*.zip
+*.csv
+!reports/model_evaluation/results/*.csv
+*.xls
+*.xlsx
+data/credit_default/*
+!data/credit_default/.gitkeep
+data/fraud/*
+!data/fraud/.gitkeep
+
+# Temporary or ad-hoc model dumps (preserve trained Phase 2 .joblib artifacts)
+*.pkl
+!models/.gitkeep
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment & IDE files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
